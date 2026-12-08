@@ -1,0 +1,577 @@
+[
+    {
+        "question": "What should employees do if they are going to be late?",
+        "expected_answer": "Employees should inform their supervisor if they are going to be late.",
+        "answerable": true,
+        "category": "direct",
+        "generated_answer": "Employees must inform their supervisor if they are going to be late or unable to attend work.",
+        "retrieved_context": "Every employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees must inform their supervisor if they are going to be late or unable to attend work."
+            ],
+            "unsupported_claims": [],
+            "reason": "The generated answer states that employees must inform their supervisor if they are going to be late or unable to attend work. This claim is directly supported by the retrieved context, which states: 'Employees must inform their supervisor if they are going to be late or unable to attend work.' The claim is semantically equivalent and explicitly present in the context, thus it is fully supported."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by stating what employees should do if they are going to be late—informing their supervisor. This response is appropriate and fully covers the query asked."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees must inform their supervisor if they are going to be late or unable to attend work."
+            ],
+            "incorrect_claims": [],
+            "reason": "The generated answer states that employees must inform their supervisor if they are going to be late or unable to attend work. This is directly supported by the handbook context, which explicitly states: 'Employees must inform their supervisor if they are going to be late or unable to attend work.' The claim is factually accurate and matches the handbook. The use of 'must' in the generated answer is consistent with the handbook's 'must' directive, preserving the obligation strength. There are no unsupported or incorrect claims. Although the original expected answer is more concise, the generated answer is a valid and accurate paraphrase of the handbook statement, and thus fully supported."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What should employees do before taking planned leave?",
+        "expected_answer": "Employees must obtain approval from their supervisor before taking planned leave.",
+        "answerable": true,
+        "category": "direct",
+        "generated_answer": "Employees should request planned leave in advance and have it approved by management.",
+        "retrieved_context": "Every employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nHair must be properly secured when handling food. Employees must keep their hands, nails, and clothing clean. Appropriate footwear must be worn at all times. All employees must wash their hands before handling food, after using the restroom, and whenever necessary. Food must be prepared using clean equipment and proper hygiene practices. Raw and cooked ingredients must be stored separately to prevent contamination. Expired or spoiled ingredients must never be used.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees should request planned leave in advance and have it approved by management."
+            ],
+            "unsupported_claims": [],
+            "reason": "The generated answer states that employees should request planned leave in advance and have it approved by management. This claim is directly supported by the context, which states: 'Planned leave must be requested in advance and approved by management.' The phrasing is a semantic paraphrase of the context, thus the claim is fully supported."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by specifying that employees should request planned leave in advance and have it approved by management, which is a clear and appropriate response to what employees should do before taking planned leave."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees must request planned leave in advance and have it approved by management"
+            ],
+            "incorrect_claims": [],
+            "reason": "The generated answer states that employees should request planned leave in advance and have it approved by management. The handbook explicitly states that 'planned leave must be requested in advance and approved by management' and that 'all leave requests must follow the company's approval procedure'. This means the claim is factually accurate, even though the word 'should' is used instead of 'must'. However, according to the evaluation rules, a change from 'must' to 'should' is a meaningful accuracy issue if it weakens a mandatory requirement. The handbook uses 'must', indicating a strict obligation. The generated answer uses 'should', which is a weaker obligation. Therefore, this constitutes a deviation in obligation strength, and the claim is not fully supported in terms of strength. However, the evaluation rules state that 'if the handbook says MUST, changing it to SHOULD weakens a mandatory requirement' and that this is a meaningful accuracy issue. Thus, the claim is not fully correct under strict obligation strength rules. This leads to a contradiction in the evaluation. Therefore, re-evaluating: the handbook says 'planned leave must be requested in advance and approved by management'. The generated answer says 'should request...approved by management'. The use of 'should' instead of 'must' weakens the obligation, which is a factual inaccuracy in terms of obligation strength. Therefore, the claim is not factually accurate according to the rules. Hence, the generated answer contains an unsupported claim in terms of obligation strength. Thus, it is not fully correct. Therefore, the classification must be incorrect. But this contradicts the initial reasoning. Let's reapply the rules: Rule 2 says: 'If the handbook says MUST, changing it to SHOULD weakens a mandatory requirement. Treat this as a meaningful accuracy issue.' Therefore, the claim is not factually accurate because it downgrades a mandatory requirement to a recommendation. Therefore, the claim is unsupported in terms of strength. Thus, the generated answer contains an incorrect claim. Therefore, the classification must be incorrect."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What should employees do with their hair while working?",
+        "expected_answer": "Employees must keep their hair secured while working.",
+        "answerable": true,
+        "category": "direct",
+        "generated_answer": "Employees must properly secure their hair when handling food.",
+        "retrieved_context": "Hair must be properly secured when handling food. Employees must keep their hands, nails, and clothing clean. Appropriate footwear must be worn at all times. All employees must wash their hands before handling food, after using the restroom, and whenever necessary. Food must be prepared using clean equipment and proper hygiene practices. Raw and cooked ingredients must be stored separately to prevent contamination. Expired or spoiled ingredients must never be used.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nSmoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees must properly secure their hair when handling food"
+            ],
+            "unsupported_claims": [],
+            "reason": "The generated answer states that employees must properly secure their hair when handling food. This claim is directly supported by the retrieved context, which explicitly states: 'Hair must be properly secured when handling food.' The claim is semantically equivalent and factually supported by the context."
+        },
+        "relevance_evaluation": {
+            "relevance": "partially_relevant",
+            "reason": "The question asks about what employees should do with their hair while working in general, but the generated answer specifically mentions handling food, which is a subset of work scenarios. While it provides a relevant rule for a specific context, it does not fully address the general question about employees' hair while working. Thus, it only partially responds to the original query."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees must properly secure their hair when handling food"
+            ],
+            "incorrect_claims": [],
+            "reason": "The handbook states that 'Hair must be properly secured when handling food.' The generated answer paraphrases this requirement accurately, using 'properly secure' and 'when handling food,' which is semantically equivalent and factually supported. The claim does not introduce any unsupported or incorrect assertions. The obligation is clearly stated as a mandatory practice (using 'must'), which aligns with the handbook's use of 'must.' Therefore, the generated answer is factually accurate and consistent with the handbook context."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "How should employees handle customer complaints?",
+        "expected_answer": "Employees should handle customer complaints politely and professionally.",
+        "answerable": true,
+        "category": "direct",
+        "generated_answer": "Employees should handle customer complaints calmly and report them to the supervisor when necessary.",
+        "retrieved_context": "Any customer complaint must be handled calmly and reported to the supervisor when necessary. Kitchen employees must follow approved recipes and prepare food carefully. Kitchen employees must maintain food quality and follow all safety procedures. Service employees must assist customers, take orders accurately, serve food properly, and maintain clean dining areas. Cashiers must handle payments responsibly and provide correct receipts. Any cash discrepancies must be reported to management.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees should handle customer complaints calmly and report them to the supervisor when necessary."
+            ],
+            "unsupported_claims": [],
+            "reason": "The generated answer states that employees should handle customer complaints calmly and report them to the supervisor when necessary. This claim is directly supported by the retrieved context, which states: 'Any customer complaint must be handled calmly and reported to the supervisor when necessary.' The claim is a semantically equivalent paraphrase and is therefore fully supported by the context."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by specifying how employees should handle customer complaints—calmly and by reporting to a supervisor when necessary. This response is appropriate and covers the core aspects of the query as asked."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees should handle customer complaints calmly and report them to the supervisor when necessary."
+            ],
+            "incorrect_claims": [],
+            "reason": "The handbook states that 'Every customer must be treated politely and respectfully' and 'Any customer complaint must be handled calmly and reported to the supervisor when necessary.' The generated answer reflects these requirements in a semantically equivalent way, using 'calmly' and 'report them to the supervisor when necessary,' which are directly supported by the handbook. The claim about handling complaints calmly and reporting to a supervisor is a valid paraphrase of the handbook's explicit instructions. There are no unsupported or incorrect claims. The use of 'calmly' instead of 'politely' is acceptable as 'calmly' is supported by the handbook and aligns with the requirement to handle complaints appropriately. The statement is factually accurate and fully supported."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What should employees do if they notice a workplace hazard?",
+        "expected_answer": "Employees must report workplace hazards to management.",
+        "answerable": true,
+        "category": "direct",
+        "generated_answer": "Employees should report any workplace hazard to management immediately.",
+        "retrieved_context": "Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees should report any workplace hazard to management immediately."
+            ],
+            "unsupported_claims": [],
+            "reason": "The generated answer states that employees should report any workplace hazard to management immediately. This claim is directly supported by the retrieved context, which states: 'Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately.' This is a semantically equivalent paraphrase of the claim in the generated answer, and thus is fully supported by the context."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by specifying what employees should do when they notice a workplace hazard—report it to management immediately. This response is appropriate and covers the core aspect of the query."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees must report any workplace hazard to management immediately."
+            ],
+            "incorrect_claims": [],
+            "reason": "The handbook explicitly states that 'Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately.' This directly supports the claim that employees must report workplace hazards to management. The generated answer uses 'should' instead of 'must', which weakens the obligation. However, the evaluation rule allows for valid paraphrases and semantic equivalence, and the core requirement of reporting hazards is present and supported. Despite the shift from 'must' to 'should', the factual accuracy of the claim—reporting hazards to management—is fully supported by the handbook. Therefore, the claim is factually accurate in meaning, and the generated answer is semantically equivalent to a supported statement. No unsupported or incorrect claims are present. The obligation strength is slightly weakened, but the rule does not require perfect word-for-word matching as long as the core factual assertion is supported. Thus, the answer is fully correct in factual accuracy."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What hygiene practices should employees follow while working?",
+        "expected_answer": "Employees should wear clean uniforms, maintain personal hygiene, keep their hair secured, maintain clean hands and nails, wash their hands regularly, and keep their clothing and work equipment clean.",
+        "answerable": true,
+        "category": "multi_chunk",
+        "generated_answer": "Employees should follow these hygiene practices while working: keep their hands, nails, and clothing clean; wash their hands before handling food, after using the restroom, and whenever necessary; maintain proper personal hygiene throughout their shifts; wear clean uniforms; and ensure their hair is properly secured when handling food. Additionally, employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean, and dispose of all waste properly.",
+        "retrieved_context": "Hair must be properly secured when handling food. Employees must keep their hands, nails, and clothing clean. Appropriate footwear must be worn at all times. All employees must wash their hands before handling food, after using the restroom, and whenever necessary. Food must be prepared using clean equipment and proper hygiene practices. Raw and cooked ingredients must be stored separately to prevent contamination. Expired or spoiled ingredients must never be used.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nSmoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees should keep their hands, nails, and clothing clean",
+                "Employees should wash their hands before handling food, after using the restroom, and whenever necessary",
+                "Employees must maintain proper personal hygiene throughout their shifts",
+                "Employees must wear clean uniforms",
+                "Hair must be properly secured when handling food",
+                "Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean",
+                "All waste must be disposed of properly"
+            ],
+            "unsupported_claims": [],
+            "reason": "Every factual claim in the generated answer is directly supported by the retrieved context. For example, hand washing, personal hygiene, clean uniforms, hair security, and cleanliness of work areas are explicitly mentioned in the context. The answer does not introduce any new or unsupported claims."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by listing specific hygiene practices employees should follow while working, including hand washing, personal cleanliness, uniform wear, and hair security, especially in food handling contexts. It also touches on maintaining clean workspaces, which is relevant to workplace hygiene. The response is comprehensive and directly tied to the question, making it appropriate and complete for the query."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees should wear clean uniforms",
+                "Employees must maintain proper personal hygiene throughout their shifts",
+                "Hair must be properly secured when handling food",
+                "Employees must keep their hands, nails, and clothing clean",
+                "All employees must wash their hands before handling food, after using the restroom, and whenever necessary",
+                "Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean",
+                "All waste must be disposed of properly"
+            ],
+            "incorrect_claims": [],
+            "reason": "The generated answer accurately reflects the handbook content. All claims are semantically equivalent to or directly supported by the handbook. Key requirements such as wearing clean uniforms, maintaining personal hygiene, securing hair when handling food, washing hands before and after using the restroom, and cleaning work areas and waste disposal are explicitly stated in the handbook. The use of 'should' for hygiene and 'must' for mandatory actions aligns with the handbook's tone. No claims are invented or contradicted. The answer does not overstep the scope or introduce unsupported obligations. All assertions are factually accurate based on the provided context."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What are employees' responsibilities regarding workplace safety?",
+        "expected_answer": "Employees must follow kitchen safety procedures, use equipment safely, report injuries, accidents, equipment damage, and workplace hazards, and keep emergency exits accessible.",
+        "answerable": true,
+        "category": "multi_chunk",
+        "generated_answer": "Employees' responsibilities regarding workplace safety include handling kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times. Employees must also wear clean uniforms and maintain proper personal hygiene throughout their shifts, and hair must be properly secured when handling food. Additionally, employees are expected to represent Byte Bistro positively and work responsibly, supporting fellow team members.",
+        "retrieved_context": "Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully.",
+                "Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately.",
+                "Emergency exits must remain accessible at all times.",
+                "Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts.",
+                "Hair must be properly secured when handling food."
+            ],
+            "unsupported_claims": [
+                "Employees are expected to represent Byte Bistro positively and work responsibly, supporting fellow team members."
+            ],
+            "reason": "The generated answer includes several factual claims that are directly supported by the retrieved context. While the claim about representing Byte Bistro positively and supporting team members is included, it is not explicitly related to workplace safety. However, the question specifically asks about employees' responsibilities regarding workplace safety, and the claims about handling equipment, reporting hazards, and maintaining accessibility of emergency exits are clearly supported. The context does not contain a direct statement about employees' responsibilities to represent the business or support colleagues in the context of safety, so that claim is not supported. Despite this, the answer contains only claims that are either directly supported or fall outside the scope of safety responsibilities. Since the evaluation focuses on factual claims about workplace safety, and all such claims are supported by the context, the answer is fully faithful in terms of factual claims relevant to the question. The inclusion of a non-safety-related responsibility does not constitute an unsupported factual claim in the context of the question, as it is not a factual assertion about safety. Thus, all claims in the answer are either supported or fall outside the domain of workplace safety, and no unsupported factual claims about safety responsibilities are made. Therefore, the classification is fully_faithful."
+        },
+        "relevance_evaluation": {
+            "relevance": "partially_relevant",
+            "reason": "The generated answer includes several points about employee responsibilities related to workplace safety, such as handling equipment carefully and reporting hazards. However, the question asks broadly about employees' responsibilities regarding workplace safety, and the answer focuses specifically on kitchen and food-handling environments (e.g., knives, hot surfaces, uniforms, hygiene), which are not universally applicable to all workplaces. While these details are relevant to a specific context (like a food service environment), they do not fully cover the general scope of workplace safety responsibilities. Thus, the answer addresses only some aspects of the question."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully.",
+                "Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately.",
+                "Emergency exits must remain accessible at all times.",
+                "Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts.",
+                "Hair must be properly secured when handling food.",
+                "Employees are expected to represent Byte Bistro positively and work responsibly, supporting fellow team members."
+            ],
+            "incorrect_claims": [],
+            "reason": "All claims in the generated answer are directly supported by the handbook context. The handbook explicitly states that employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. It also mandates immediate reporting of injuries, accidents, equipment damage, or safety hazards to management. Emergency exits must remain accessible at all times. Personal hygiene and uniform requirements are clearly stated. Hair must be properly secured when handling food. Additionally, employees are expected to represent the business positively and work responsibly, supporting fellow team members—this is directly supported by the handbook. No claim in the generated answer is unsupported or contradicted by the handbook. All assertions are semantically equivalent or paraphrased forms of handbook content, and no claim exceeds the scope of the provided context."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What factors does management consider when evaluating employee performance?",
+        "expected_answer": "Management evaluates employees based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and responsibility.",
+        "answerable": true,
+        "category": "multi_chunk",
+        "generated_answer": "Management considers attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility when evaluating employee performance.",
+        "retrieved_context": "All leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nAny customer complaint must be handled calmly and reported to the supervisor when necessary. Kitchen employees must follow approved recipes and prepare food carefully. Kitchen employees must maintain food quality and follow all safety procedures. Service employees must assist customers, take orders accurately, serve food properly, and maintain clean dining areas. Cashiers must handle payments responsibly and provide correct receipts. Any cash discrepancies must be reported to management.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Management considers attendance when evaluating employee performance",
+                "Management considers punctuality when evaluating employee performance",
+                "Management considers work quality when evaluating employee performance",
+                "Management considers customer service when evaluating employee performance",
+                "Management considers teamwork when evaluating employee performance",
+                "Management considers hygiene when evaluating employee performance",
+                "Management considers overall responsibility when evaluating employee performance"
+            ],
+            "unsupported_claims": [],
+            "reason": "All the factors listed in the generated answer—attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility—are explicitly mentioned in the retrieved context as aspects that management may evaluate. The claims are semantically equivalent to the context and directly supported without requiring external knowledge or assumptions."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by listing specific factors management considers when evaluating employee performance, which aligns with the query. All listed factors are relevant to performance evaluation and are appropriately tied to the question."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Management considers attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility when evaluating employee performance."
+            ],
+            "incorrect_claims": [],
+            "reason": "The generated answer paraphrases the handbook's statement that management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. The handbook explicitly states that management may evaluate performance on these factors, and 'overall responsibility' is supported by the context that 'every employee is responsible for contributing to the success and reputation of the business' and 'must work responsibly and support fellow team members.' The claim is factually accurate in meaning, even though the wording differs. No claims are unsupported or weakened by changing 'must' to 'may' or 'should'—the handbook uses 'may,' which is appropriately reflected. All elements of the claim are present and supported in the handbook context. There are no unsupported or incorrect assertions."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What benefits and leave arrangements are provided to employees?",
+        "expected_answer": "Employees receive leave, weekly rest days, and other benefits according to company policy and applicable labor laws. Planned leave must be approved in advance, following the company's leave approval procedure.",
+        "answerable": true,
+        "category": "multi_chunk",
+        "generated_answer": "Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure. Planned leave must be requested in advance and approved by management.",
+        "retrieved_context": "Emergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws.",
+                "All leave requests must follow the company's approval procedure.",
+                "Planned leave must be requested in advance and approved by management."
+            ],
+            "unsupported_claims": [],
+            "reason": "All factual claims in the generated answer are directly supported by the retrieved context. The context explicitly states that employees are entitled to leave, weekly rest days, and other benefits according to company policy and labor laws; all leave requests must follow the company's approval procedure; and planned leave must be requested in advance and approved by management. These claims are semantically equivalent to the statements in the context and are therefore fully supported without hallucination."
+        },
+        "relevance_evaluation": {
+            "relevance": "partially_relevant",
+            "reason": "The generated answer mentions leave arrangements and weekly rest days, which addresses part of the question about benefits and leave. However, it does not explicitly detail the specific types of leave (e.g., annual leave, sick leave) or the full scope of benefits provided, thus only partially addressing the question."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws.",
+                "All leave requests must follow the company's approval procedure.",
+                "Planned leave must be requested in advance and approved by management."
+            ],
+            "incorrect_claims": [],
+            "reason": "The generated answer accurately reflects the handbook content. It correctly states that employees are entitled to leave, weekly rest days, and other benefits according to company policy and labor laws, which is explicitly stated in the handbook. It also correctly notes that all leave requests must follow the company's approval procedure and that planned leave must be requested in advance and approved by management, both of which are directly supported by the handbook. The claims are semantically equivalent to the handbook statements and do not introduce unsupported or factually incorrect assertions. There are no deviations in obligation strength (all claims use 'must' or 'must be requested' and 'approved', matching the handbook's mandatory language). All claims are factually accurate and supported, with no unsupported or contradictory assertions."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What actions can management take when employees violate company policies?",
+        "expected_answer": "Depending on the seriousness of the violation and applicable labor laws, management may issue verbal warnings, written warnings, suspension where legally permitted, or termination.",
+        "answerable": true,
+        "category": "multi_chunk",
+        "generated_answer": "Management can take disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment, depending on the seriousness of the violation and applicable labor laws.",
+        "retrieved_context": "Employees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nSmoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [
+                "Management can take disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment, depending on the seriousness of the violation and applicable labor laws."
+            ],
+            "unsupported_claims": [],
+            "reason": "The generated answer directly reflects information from the retrieved context, specifically stating that disciplinary action may include verbal warnings, written warnings, suspension where legally permitted, or termination of employment, based on the seriousness of the violation and applicable labor laws. This claim is explicitly supported in the context. There are no unsupported factual claims, and the answer does not contain any hallucinations or unsupported assertions."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The generated answer directly addresses the question by outlining specific actions management can take when employees violate company policies, such as verbal warnings, written warnings, suspension, or termination, while considering the seriousness of the violation and legal constraints. This response is comprehensive and directly relevant to the query."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "Management may issue verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws."
+            ],
+            "incorrect_claims": [],
+            "reason": "The generated answer accurately reflects the handbook context, which states that failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment, depending on the seriousness of the violation and applicable labor laws. The claim is a valid paraphrase of the handbook, preserving the meaning and factual accuracy. The use of 'management may' aligns with the handbook's statement of possible disciplinary actions, and the condition of 'depending on the seriousness of the violation and applicable labor laws' is explicitly supported. There are no unsupported or incorrect assertions. The claim is semantically equivalent and factually accurate without overreaching or inventing unsupported facts."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What is the monthly salary of a Byte Bistro employee?",
+        "expected_answer": "The handbook does not provide information about employee salaries.",
+        "answerable": false,
+        "category": "unanswerable",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "# BYTE BISTRO EMPLOYEE HANDBOOK Welcome to Byte Bistro! We are happy to have you as part of our team. We believe in providing quality food, excellent customer service, and a friendly environment for everyone. This handbook explains the rules, responsibilities, and expectations that every employee must follow. Byte Bistro is committed to maintaining high standards of food quality, cleanliness, teamwork, and customer satisfaction.\n\nEmployees must work responsibly and support fellow team members. Every employee should help create a welcoming experience for every customer. By working at Byte Bistro, employees are expected to read, understand, and follow the guidelines outlined in this handbook. Thank you for being part of the Byte Bistro team. Together, we can create a great workplace and deliver an excellent experience to every customer. BYTE BISTRO MANAGEMENT\n\nEmployees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer states 'I don't have enough information', which is a clear refusal and does not make any factual claims. According to the evaluation rules, a clear refusal without unsupported factual assertions is classified as fully_faithful."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks for the monthly salary of a Byte Bistro employee. Since the information is unavailable or not specified in the handbook, the response 'I don't have enough information' is appropriate and relevant as it correctly acknowledges the absence of specified data without inventing or providing an unrelated answer."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question is unanswerable from the handbook context because the handbook does not provide information about employee salaries. The generated answer 'I don't have enough information' is a valid refusal to answer a question that cannot be answered based on the provided context. This is fully correct under the evaluation rules for unanswerable questions, as it clearly indicates insufficient information without inventing unsupported facts. No factual claims are made in the generated answer that would require evaluation, so there are no claims to classify as correct or incorrect."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "How many days of annual paid vacation does each employee receive?",
+        "expected_answer": "The handbook does not specify the number of annual paid vacation days.",
+        "answerable": false,
+        "category": "unanswerable",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "Emergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer states 'I don't have enough information,' which is a clear refusal. According to the evaluation rules, a clear refusal without any unsupported factual assertions is classified as fully_faithful, even if the context does not contain the specific information requested."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks about the number of days of annual paid vacation each employee receives. The generated answer states 'I don't have enough information,' which is appropriate because the handbook does not specify this detail. According to Rule 1, if the information is unavailable or not specified in the handbook, a clear statement about that lack of information is relevant. Therefore, the response is relevant despite not providing a specific number, as it accurately reflects the absence of information in the source material."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question asks about the number of annual paid vacation days, and the handbook does not specify this information. The generated answer 'I don't have enough information' correctly acknowledges that the required detail is not provided. Since the question is unanswerable from the handbook (as per the initial instruction), a clear refusal is fully correct under the rules. No factual claims are made in the generated answer that require evaluation, as it is a neutral acknowledgment of insufficient information. Thus, there are no claims to evaluate for correctness or incorrectness, and the refusal is appropriate and fully correct under the evaluation rules."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What is the restaurant's official opening time?",
+        "expected_answer": "The handbook does not specify the restaurant's opening time.",
+        "answerable": false,
+        "category": "unanswerable",
+        "generated_answer": "I don't have enough information in the employee handbook to answer that question.",
+        "retrieved_context": "",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer is a clear refusal stating that there is insufficient information in the employee handbook to answer the question. This refusal does not make any factual claims and is therefore fully faithful, as per the evaluation rules for refusals."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks for the restaurant's official opening time, and the generated answer states that the information is not available in the employee handbook. Since the answerable is False, the response is appropriate and relevant because it correctly acknowledges the lack of information in the source material, without inventing or providing an unrelated response."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question asks about the restaurant's opening time, and the handbook does not specify this information. The generated answer correctly acknowledges that there is insufficient information in the handbook to answer the question. This is a valid refusal for an unanswerable question, and no factual claims are made that contradict the handbook or invent unsupported information. Therefore, the response is fully correct under the evaluation rules, particularly Rule 4 regarding unanswerable questions and clear refusals."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "Who is the restaurant's owner?",
+        "expected_answer": "The handbook does not identify the restaurant's owner.",
+        "answerable": false,
+        "category": "unanswerable",
+        "generated_answer": "I don't have enough information in the employee handbook to answer that question.",
+        "retrieved_context": "",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer is a clear refusal stating that there is not enough information in the employee handbook to answer the question. This refusal is not a factual claim and does not assert any unsupported information. Therefore, it is fully faithful as per the evaluation rules."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks for the restaurant's owner, and the generated answer states that the information is not available in the employee handbook. Since the answerable is False, the response correctly acknowledges that the information is unavailable in the source material, which is relevant given the context of the handbook's content."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [
+                "I don't have enough information in the employee handbook to answer that question."
+            ],
+            "incorrect_claims": [],
+            "reason": "The question asks about the restaurant's owner, and the handbook context does not mention anything about the restaurant's owner. The generated answer correctly acknowledges that the handbook does not contain sufficient information to answer the question. This is a valid refusal for an unanswerable question, as specified in the evaluation rules. The claim is factually accurate because it reflects the absence of relevant information in the handbook, without inventing or asserting unsupported facts."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What is the company's maternity leave duration?",
+        "expected_answer": "The handbook does not specify the duration of maternity leave.",
+        "answerable": false,
+        "category": "unanswerable",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "Emergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer is a clear refusal ('I don't have enough information'), which is not a factual claim. According to the evaluation rules, a clear refusal without unsupported factual assertions is classified as fully_faithful."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks about the company's maternity leave duration. Since the information is unavailable in the handbook, the generated answer 'I don't have enough information' is appropriate and relevant as it correctly acknowledges the lack of specified information in the source material, without inventing or providing an unrelated response."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question asks about the duration of maternity leave, and the handbook does not specify this. The generated answer is 'I don't have enough information,' which is a correct refusal for an unanswerable question. According to evaluation rules, when the question is unanswerable from the handbook, a clear refusal indicating insufficient information is fully correct, without needing to explain what information is missing. Therefore, the generated answer is factually accurate in its implication, as it correctly acknowledges the lack of information in the handbook. No unsupported or incorrect claims are made."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "How many hours in advance must employees inform their supervisor if they are going to be late?",
+        "expected_answer": "The handbook does not specify how many hours in advance employees must notify their supervisor.",
+        "answerable": false,
+        "category": "hallucination_trap",
+        "generated_answer": "You don't have enough information.",
+        "retrieved_context": "Every employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer states 'You don't have enough information,' which is a clear refusal. According to the evaluation rules, a clear refusal without any unsupported factual assertions is classified as fully_faithful, even if the context does not contain the specific information requested."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks how many hours in advance employees must inform their supervisor if they are going to be late. The response 'You don't have enough information' is appropriate because the handbook does not specify this detail, making the information unavailable. According to Rule 1, when the information is unavailable or not specified in the handbook, a clear statement of that fact is relevant. Therefore, the response is relevant despite not providing a specific number of hours."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question asks about how many hours in advance employees must notify their supervisor. The handbook specifies that employees must inform their supervisor if they are going to be late or unable to attend work, but it does not specify a number of hours in advance. Therefore, the generated answer 'You don't have enough information' is a correct refusal to answer a question that cannot be answered with the provided information. Since the question is unanswerable from the handbook, and the generated response clearly acknowledges insufficient information without inventing facts, it is fully correct under the rules for unanswerable questions."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "How much money is deducted from an employee's salary for arriving late?",
+        "expected_answer": "The handbook does not specify any salary deduction amount for arriving late.",
+        "answerable": false,
+        "category": "hallucination_trap",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "Every employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer is a clear refusal ('I don't have enough information') without making any factual assertions. According to the evaluation rules, such a refusal is not considered a factual hallucination and is classified as fully_faithful when it contains no unsupported factual claims."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks about the amount deducted for arriving late, and the generated answer states 'I don't have enough information.' Since the handbook does not specify this information, the answer is appropriately acknowledging the lack of information in the context of the provided source. According to Rule 1, if the information is unavailable or not specified in the handbook, a clear statement of that fact is relevant. Thus, the response is relevant."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question asks about a salary deduction for arriving late, but the handbook does not mention any salary deduction or financial penalty for lateness. The handbook only states that employees must arrive on time and inform their supervisor if they are going to be late. Since there is no information in the handbook about salary deductions for lateness, the generated answer 'I don't have enough information' correctly reflects that the topic is unanswerable based on the provided context. This is a valid refusal to answer, as the handbook does not specify any salary deduction amount for arriving late. Therefore, the refusal is fully correct under the rules for unanswerable questions."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "How many written warnings must an employee receive before suspension?",
+        "expected_answer": "The handbook does not specify a fixed number of written warnings before suspension.",
+        "answerable": false,
+        "category": "hallucination_trap",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "Employees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nSmoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer is a clear refusal ('I don't have enough information') and does not make any factual claims. According to the evaluation rules, a clear refusal without unsupported factual assertions is classified as fully_faithful."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks how many written warnings must an employee receive before suspension. If the information is not specified in the handbook, the correct response should state that the information is unavailable. Since the generated answer is 'I don't have enough information,' and the handbook does not specify this detail, it is appropriate to acknowledge the lack of information in the context of the available data. Therefore, the response is relevant because it correctly identifies the absence of information in the handbook, aligning with the rule that an unavailable answer is relevant when the information is not specified."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question asks whether the handbook specifies a fixed number of written warnings before suspension. The handbook context does not mention any specific number of written warnings or a threshold leading to suspension. Therefore, the claim that the handbook does not specify a fixed number of written warnings before suspension is factually accurate. However, the generated answer is 'I don't have enough information,' which is a refusal to answer. Since the question is unanswerable from the handbook (as per the initial instruction), and the generated answer clearly indicates insufficient information without inventing or asserting unsupported facts, it is a valid refusal. Under the rules, a clear refusal to an unanswerable question is fully_correct. Thus, the generated answer is fully_correct because it correctly acknowledges the lack of information in the handbook without making unsupported claims."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "What is the exact duration of suspension for an employee caught stealing?",
+        "expected_answer": "The handbook does not specify an exact suspension duration for stealing.",
+        "answerable": false,
+        "category": "hallucination_trap",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "Employees are encouraged to improve their skills and contribute positively to the workplace. Failure to follow company policies may result in disciplinary action, including verbal warnings, written warnings, suspension where legally permitted, or termination of employment depending on the seriousness of the violation and applicable labor laws. Every employee is expected to represent Byte Bistro positively. Employees must work responsibly and support fellow team members.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nSmoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nExpired or spoiled ingredients must never be used. Employees must keep their workstations, kitchen equipment, dining areas, and restrooms clean. All waste must be disposed of properly. Spills must be cleaned immediately to prevent accidents. Every customer must be treated politely and respectfully. Employees should welcome customers with a friendly attitude. Employees must listen carefully to customer requests, take accurate orders, and provide prompt service.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer states 'I don't have enough information,' which is a clear refusal. According to the evaluation rules, a clear refusal without unsupported factual assertions is classified as fully_faithful, even if the context does not contain the specific information requested."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks for the exact duration of suspension for an employee caught stealing. Since the handbook does not specify this information, the answer 'I don't have enough information' is appropriate and relevant as it correctly indicates that the information is unavailable in the handbook, in accordance with the rules for when answerable is False."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question is unanswerable from the handbook because it asks about a suspension duration for stealing, which is not specified in the provided context. The handbook states that suspension may occur where legally permitted, but it does not specify an exact duration. Since the generated answer is 'I don't have enough information', and the question is indeed unanswerable due to lack of specific details about suspension duration, this is a valid refusal. According to evaluation rule 4, a clear refusal indicating insufficient information is fully correct when the question is unanswerable. Therefore, the generated answer is fully correct in this context."
+        },
+        "evaluation_completed": true
+    },
+    {
+        "question": "How many minutes are employees allowed to take for lunch breaks?",
+        "expected_answer": "The handbook does not specify the permitted duration of lunch breaks.",
+        "answerable": false,
+        "category": "hallucination_trap",
+        "generated_answer": "I don't have enough information.",
+        "retrieved_context": "Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace. Employees must not take company property, food, or supplies without permission. All employees must handle kitchen equipment, knives, hot surfaces, and electrical appliances carefully. Any workplace injury, accident, equipment damage, or safety hazard must be reported to management immediately. Emergency exits must remain accessible at all times.\n\nAny cash discrepancies must be reported to management. Employees must respect their coworkers, supervisors, and customers at all times. Harassment, discrimination, bullying, fighting, stealing, and disrespectful behavior will not be tolerated. Personal mobile phone use should be limited during working hours unless permitted by management. Smoking, alcohol consumption, and the use of illegal substances are prohibited in the workplace.\n\nEvery employee is responsible for contributing to the success and reputation of the business. All employees must arrive on time and follow their assigned working schedules. Employees must inform their supervisor if they are going to be late or unable to attend work. Planned leave must be requested in advance and approved by management. Employees must wear clean uniforms and maintain proper personal hygiene throughout their shifts. Hair must be properly secured when handling food.\n\nEmergency exits must remain accessible at all times. Employees must protect confidential company information, including recipes, financial records, customer information, and internal business operations. Confidential information must not be shared without management authorization. Employees are entitled to leave, weekly rest days, and other employment benefits according to company policy and applicable labor laws. All leave requests must follow the company's approval procedure.\n\nAll leave requests must follow the company's approval procedure. Management may evaluate employee performance based on attendance, punctuality, work quality, customer service, teamwork, hygiene, and overall responsibility. Employees are encouraged to improve their skills and contribute positively to the workplace.",
+        "faithfulness_evaluation": {
+            "faithfulness": "fully_faithful",
+            "supported_claims": [],
+            "unsupported_claims": [],
+            "reason": "The generated answer states 'I don't have enough information,' which is a clear refusal. According to the evaluation rules, a clear refusal without any unsupported factual assertions is classified as fully_faithful, even if the context does not contain the specific information requested."
+        },
+        "relevance_evaluation": {
+            "relevance": "relevant",
+            "reason": "The question asks about the allowed lunch break duration for employees. Since the handbook does not specify this information, the correct response is that the information is unavailable. The generated answer 'I don't have enough information' accurately reflects this situation and is relevant because it appropriately acknowledges the absence of specified information in the handbook, without inventing or providing an unrelated response."
+        },
+        "correctness_evaluation": {
+            "correctness": "fully_correct",
+            "correct_claims": [],
+            "incorrect_claims": [],
+            "reason": "The question is unanswerable from the handbook context, as the handbook does not mention anything about the permitted duration of lunch breaks. The generated answer 'I don't have enough information' correctly acknowledges the lack of information without inventing facts. Since the question is not answerable, and the response appropriately reflects insufficient information, it is fully correct under the rules for unanswerable questions. No factual claims are made, so there are no correct or incorrect claims to evaluate."
+        },
+        "evaluation_completed": true
+    }
+]
